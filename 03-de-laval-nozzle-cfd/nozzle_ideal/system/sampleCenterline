@@ -1,0 +1,27 @@
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      sampleCenterline;
+}
+
+type            sets;
+libs            ("libsampling.so");
+writeControl    writeTime;
+interpolationScheme cellPoint;
+setFormat       csv;
+
+sets
+(
+    centerline
+    {
+        type    lineUniform;
+        axis    x;
+        start   (-0.094944 0.0005 0);
+        end     (0.224775 0.0005 0);
+        nPoints 220;
+    }
+);
+
+fields          (p T U Ma);

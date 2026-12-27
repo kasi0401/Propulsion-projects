@@ -1,0 +1,12 @@
+{
+  "source_project": "03-de-laval-nozzle-cfd",
+  "contour_name": "Rao 80% Bell",
+  "theta_n_deg": 22.65,
+  "theta_e_deg": 13.96,
+  "divergence_factor_rao": 0.98522,
+  "divergence_factor_conical_15deg": 0.98296,
+  "length_diverging_rao_mm": 66.78,
+  "length_diverging_conical_mm": 84.42,
+  "yplus1_first_cell_um": 0.975,
+  "cad_csv": "results/rao_bell_contour_cad.csv"
+}

@@ -1,0 +1,10 @@
+FoamFile { format ascii; class volVectorField; location "0/fluid"; object U; }
+dimensions [velocity];
+internalField uniform (16.800 0 0);
+boundaryField
+{
+    #includeEtc "caseDicts/setConstraintTypes"
+    fluidInlet  { type fixedValue; value $internalField; }
+    fluidOutlet { type zeroGradient; }
+    fluid_to_metal { type noSlip; }
+}

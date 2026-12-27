@@ -1,0 +1,31 @@
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      controlDict;
+}
+
+regionSolvers
+{
+    fluid           fluid;
+    metal           solid;
+}
+
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         0.5;
+deltaT          1e-4;
+adjustTimeStep  yes;
+maxCo           1.5;
+maxDeltaT       5e-3;
+writeControl    adjustableRunTime;
+writeInterval   0.25;
+purgeWrite      0;
+writeFormat     ascii;
+writePrecision  6;
+writeCompression off;
+timeFormat      general;
+timePrecision   6;
+runTimeModifiable true;

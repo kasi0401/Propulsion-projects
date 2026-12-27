@@ -1,0 +1,4 @@
+Alloy,Density_kg_m3,Blade_Mass_g,Root_CF_MPa,Root_Bend_MPa,Root_Total_MPa,Yield_MPa,Safety_Factor,Tip_Stretch_mm,Mode1_Hz
+Al 7075-T6,2810.0,34.0,64.2,25.4,89.6,503.0,5.61,0.055,546.5
+Ti-6Al-4V,4430.0,53.6,101.2,25.4,126.6,880.0,6.95,0.055,548.0
+Inconel 718,8190.0,99.0,187.1,25.4,212.5,1035.0,4.87,0.058,537.4

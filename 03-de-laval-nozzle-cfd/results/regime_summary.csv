@@ -1,0 +1,5 @@
+Regime,Pa_kPa,NPR,Exit_Mach_1D,Exit_P_kPa,Internal_Shock,Shock_x_mm,Summerfield_Sep_x_mm,Thrust_1D_N
+Under-Expanded (Pa=20 kPa),20.0,150.0,2.758,101.33,False,-,-,5401.7
+Ideally Expanded (Pa=101.3 kPa),101.33,29.61,2.758,101.33,False,-,-,4966.5
+Over-Expanded (Pa=350 kPa),350.0,8.57,2.758,101.33,False,-,50.69,3635.7
+Internal Shock (Pa=1500 kPa),1500.0,2.0,0.248,1500.0,True,32.29,11.34,592.6

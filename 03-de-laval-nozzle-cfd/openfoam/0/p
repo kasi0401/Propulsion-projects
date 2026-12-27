@@ -1,0 +1,54 @@
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    location    "0";
+    object      p;
+}
+
+dimensions      [pressure];
+internalField   uniform 101325.0;
+
+boundaryField
+{
+    inlet
+    {
+        type            totalPressure;
+        rho             none;
+        psi             psi;
+        gamma           1.2045;
+        p0              uniform 3000000.0;
+        value           uniform 3000000.0;
+    }
+    nozzleWall      { type zeroGradient; }
+    ambientInlet
+    {
+        type            totalPressure;
+        rho             none;
+        psi             psi;
+        gamma           1.2045;
+        p0              uniform 101325.0;
+        value           uniform 101325.0;
+    }
+    farfield
+    {
+        type            totalPressure;
+        rho             none;
+        psi             psi;
+        gamma           1.2045;
+        p0              uniform 101325.0;
+        value           uniform 101325.0;
+    }
+    outlet
+    {
+        type            waveTransmissive;
+        field           p;
+        psi             psi;
+        gamma           1.2045;
+        fieldInf        101325.0;
+        lInf            0.1;
+        value           uniform 101325.0;
+    }
+    wedge1          { type wedge; }
+    wedge2          { type wedge; }
+}

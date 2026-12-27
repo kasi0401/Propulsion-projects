@@ -1,0 +1,65 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       polyBoundaryMesh;
+    location    "constant/metal/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+5
+(
+    metalEnds
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          456;
+        startFace       10012;
+    }
+    bottomHot
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          224;
+        startFace       10468;
+    }
+    topOuter
+    {
+        type            wall;
+        inGroups        List<word> 1(wall);
+        nFaces          224;
+        startFace       10692;
+    }
+    symPlanes
+    {
+        type            symmetry;
+        inGroups        List<word> 1(symmetry);
+        nFaces          544;
+        startFace       10916;
+    }
+    metal_to_fluid
+    {
+        type            mappedWall;
+        inGroups        List<word> 
+2
+(
+wall
+mapped
+)
+;
+        nFaces          416;
+        startFace       11460;
+        neighbourRegion fluid;
+        neighbourPatch  fluid_to_metal;
+        transformType   none;
+    }
+)
+
+// ************************************************************************* //

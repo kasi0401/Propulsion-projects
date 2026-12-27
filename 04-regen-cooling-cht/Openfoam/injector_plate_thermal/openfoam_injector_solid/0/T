@@ -1,0 +1,29 @@
+FoamFile { format ascii; class volScalarField; location "0"; object T; }
+dimensions [temperature];
+internalField uniform 350.0;
+boundaryField
+{
+    hotFace
+    {
+        type        fixedGradient;
+        gradient    uniform 13125;
+    }
+    topCooledFace
+    {
+        type        externalTemperature;
+        h           uniform 14000 [W/m^2/K];
+        Ta          uniform 115.0;
+        value       $internalField;
+    }
+    orificeWalls
+    {
+        type        externalTemperature;
+        h           uniform 28000 [W/m^2/K];
+        Ta          uniform 105.0;
+        value       $internalField;
+    }
+    outerRim
+    {
+        type        zeroGradient;
+    }
+}

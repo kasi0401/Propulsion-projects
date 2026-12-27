@@ -1,0 +1,10 @@
+FoamFile { format ascii; class volScalarField; location "0/fluid"; object p_rgh; }
+dimensions [pressure];
+internalField uniform 5000000.0;
+boundaryField
+{
+    #includeEtc "caseDicts/setConstraintTypes"
+    fluidInlet  { type fixedFluxPressure; value $internalField; }
+    fluidOutlet { type fixedValue; value $internalField; }
+    fluid_to_metal { type fixedFluxPressure; value $internalField; }
+}

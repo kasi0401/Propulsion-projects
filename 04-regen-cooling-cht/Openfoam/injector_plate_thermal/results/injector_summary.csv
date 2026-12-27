@@ -1,0 +1,4 @@
+Alloy,k_W_mK,T_limit_K,Peak_Face_T_K,Avg_Hot_Face_T_K,Margin_K,Status,Active_3D_Cells
+Inconel 718,19.0,1000.0,2150.9,1705.4,-1150.9,OVERHEAT,8800
+CuCrZr,320.0,850.0,392.3,367.2,457.7,SAFE,8800
+GRCop-42,310.0,950.0,396.1,370.3,553.9,SAFE,8800

@@ -1,0 +1,20 @@
+Parameter,Value,Unit
+Propellant,LOX / LCH4,-
+Target SL Thrust,5000.0,N
+Chamber Pressure Pc,30.0,bar
+O/F Ratio,3.0,kg/kg
+Chamber Temp Tc,3378.1,K
+Gamma (frozen),1.2045,-
+Molar Mass M,20.272,g/mol
+c* ideal / delivered,1812.5 / 1740.0,m/s
+Isp SL shift / delivered,282.78 / 263.33,s
+Total Mass Flow,1.9362,kg/s
+Oxidizer / Fuel Flow,1.4522 / 0.4841,kg/s
+Throat Diameter Dt,37.81,mm
+Exit Diameter De,82.55,mm
+Expansion Ratio (Ae/At),4.765,-
+Chamber Diameter Dc,75.63,mm
+Chamber Cyl. Length Lc,262.5,mm
+Characteristic Length L*,1.05,m
+Viscosity mu (chamber),6.982e-05,Pa*s
+Prandtl Number (chamber),0.8249,-

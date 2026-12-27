@@ -1,0 +1,70 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      controlDict;
+}
+
+solver          shockFluid;
+
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         0.0012;
+deltaT          1e-8;
+adjustTimeStep  yes;
+maxCo           0.35;
+maxDeltaT       5e-6;
+
+writeControl    adjustableRunTime;
+writeInterval   0.0003;
+purgeWrite      0;
+writeFormat     ascii;
+writePrecision  7;
+writeCompression off;
+timeFormat      general;
+timePrecision   6;
+
+functions
+{
+    MachNo
+    {
+        type            MachNo;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    writeTime;
+    }
+    massInlet
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   200;
+        log             true;
+        writeFields     false;
+        
+        patch           inlet;
+        operation       sum;
+        fields          (phi);
+    }
+    massExit
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+        writeControl    timeStep;
+        writeInterval   200;
+        log             true;
+        writeFields     false;
+        
+        patch           outlet;
+        operation       sum;
+        fields          (phi);
+    }
+}

@@ -1,0 +1,16 @@
+FoamFile { format ascii; class dictionary; location "system"; object controlDict; }
+solver          incompressibleFluid;
+startFrom       startTime;
+startTime       0;
+stopAt          endTime 300;
+endTime 300;
+deltaT          1;
+writeControl    timeStep;
+writeInterval 300;
+purgeWrite      0;
+writeFormat     ascii;
+writePrecision  6;
+writeCompression off;
+timeFormat      general;
+timePrecision   6;
+runTimeModifiable true;

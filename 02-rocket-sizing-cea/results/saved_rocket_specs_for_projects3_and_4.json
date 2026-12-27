@@ -1,0 +1,49 @@
+{
+  "source_project": "02-rocket-sizing-cea",
+  "solver_backend": "gibbs-py",
+  "propellant": "LOX/CH4",
+  "of_ratio": 3.0,
+  "thrust_n": 5000.0,
+  "pc_pa": 3000000.0,
+  "p_ambient_pa": 101325.0,
+  "chamber_gas": {
+    "tc_k": 3378.08,
+    "gamma": 1.2045,
+    "molar_mass_kg_mol": 0.020272,
+    "r_specific_j_kg_k": 410.14,
+    "cp_j_kg_k": 2415.76,
+    "viscosity_pa_s": 6.982383412379777e-05,
+    "prandtl": 0.82493,
+    "thermal_conductivity_w_m_k": 0.20447
+  },
+  "performance": {
+    "c_star_ideal_m_s": 1812.54,
+    "c_star_delivered_m_s": 1740.04,
+    "cf_shifting_ideal": 1.53,
+    "cf_delivered": 1.4841,
+    "isp_sl_frozen_s": 272.46,
+    "isp_sl_shifting_s": 282.78,
+    "isp_delivered_s": 263.33,
+    "isp_vac_frozen_s": 302.21,
+    "eta_cstar": 0.96,
+    "eta_cf": 0.97
+  },
+  "mass_flow": {
+    "total_kg_s": 1.93621,
+    "ox_kg_s": 1.45216,
+    "fuel_kg_s": 0.48405
+  },
+  "geometry": {
+    "throat_area_m2": 0.0011230257877826888,
+    "throat_diameter_m": 0.037814,
+    "exit_area_m2": 0.0053514991712617565,
+    "exit_diameter_m": 0.082545,
+    "expansion_ratio": 4.7653,
+    "contraction_ratio": 4.0,
+    "chamber_diameter_m": 0.075628,
+    "chamber_length_m": 0.2625,
+    "chamber_volume_m3": 0.0011791770771718234,
+    "l_star_m": 1.05,
+    "converging_half_angle_deg": 35.0
+  }
+}

@@ -1,0 +1,12 @@
+FoamFile { format ascii; class volVectorField; location "0"; object U; }
+dimensions [velocity];
+internalField uniform (45 30 0);
+boundaryField
+{
+    inlet      { type fixedValue; value uniform (45 30 0); }
+    outlet     { type inletOutlet; inletValue uniform (0 0 0); value uniform (45 30 0); }
+    sides      { type symmetry; }
+    hubWall    { type slip; }
+    shroudWall { type slip; }
+    blade      { type noSlip; }
+}

@@ -1,0 +1,42 @@
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      setFieldsDict;
+}
+
+defaultValues
+{
+    p 101325.0;
+    T 300.0;
+    U (0 0 0);
+}
+
+zones
+{
+    // Chamber + converging section (upstream of throat)
+    chamberZone
+    {
+        type box;
+        box (-0.1059 -0.2 -0.2) (0.005 0.2 0.2);
+        values
+        {
+            p 2880000.0;
+            T 3310.5;
+            U (180.9 0 0);
+        }
+    }
+    // Diverging nozzle interior (gentle pre-expanded start)
+    divergingZone
+    {
+        type box;
+        box (0.005 -0.2 -0.2) (0.0668 0.2 0.2);
+        values
+        {
+            p 250000.0;
+            T 2195.8;
+            U (1085.1 0 0);
+        }
+    }
+}

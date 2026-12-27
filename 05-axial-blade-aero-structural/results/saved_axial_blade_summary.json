@@ -1,0 +1,18 @@
+{
+  "source_project": "01-gas-turbine-cycle-sim",
+  "stage_pr": 1.3389,
+  "rpm": 12000.0,
+  "n_blades": 36,
+  "r_hub_mm": 180.0,
+  "r_tip_mm": 280.0,
+  "t0_inlet_k": 303.56,
+  "p0_inlet_kpa": 67.25,
+  "stage_dp_kpa": 22.79,
+  "midspan_w1_m_s": 332.81,
+  "ti_root_total_mpa": 126.6,
+  "ti_hand_calc_cf_mpa": 105.0,
+  "ti_safety_factor": 6.95,
+  "ti_tip_stretch_mm": 0.055,
+  "ti_first_bending_hz": 548.0,
+  "stl_triangles": 828
+}

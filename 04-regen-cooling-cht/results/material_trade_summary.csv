@@ -1,0 +1,4 @@
+Alloy,k_W_mK,T_limit_K,Peak_q_MW_m2,Peak_Twg_1D_K,Margin_K,Status,Coolant_dT_K,Coolant_dP_bar,Total_Heat_kW,EB_Err_pct
+Inconel 718,19.0,1000.0,18.48,1482.7,-482.7,OVERHEAT,190.5,0.42,318.1,0.0
+CuCrZr,320.0,850.0,27.39,853.3,-3.3,OVERHEAT,235.5,0.42,393.2,0.0
+GRCop-42,310.0,950.0,27.36,855.3,94.7,SAFE,235.3,0.42,393.0,0.0

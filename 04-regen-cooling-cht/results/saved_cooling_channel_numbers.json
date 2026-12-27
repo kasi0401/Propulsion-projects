@@ -1,0 +1,18 @@
+{
+  "source_project": "04-regen-cooling-cht",
+  "coolant": "Supercritical LCH4 (50 bar)",
+  "n_channels": 48,
+  "wall_thickness_mm": 0.8,
+  "channel_height_mm": 1.0,
+  "rib_thickness_mm": 1.0,
+  "throat_channel_width_mm": 1.58,
+  "throat_hg_w_m2k": 10889.6,
+  "throat_t_aw_k": 3358.6,
+  "throat_hc_w_m2k": 36445.6,
+  "throat_t_cool_k": 212.78,
+  "throat_v_cool_m_s": 16.8,
+  "selected_alloy": "CuCrZr",
+  "t2d_cucrzr_max_k": 755.8,
+  "t2d_inconel_max_k": 1480.6,
+  "t2d_cucrzr_eb_err_pct": 0.0
+}

@@ -1,0 +1,12 @@
+FoamFile { format ascii; class volScalarField; location "0"; object k; }
+dimensions [0 2 -2 0 0 0 0];
+internalField uniform 10.9;
+boundaryField
+{
+    inlet      { type fixedValue; value uniform 10.9; }
+    outlet     { type inletOutlet; inletValue uniform 10.9; value uniform 10.9; }
+    sides      { type symmetry; }
+    hubWall    { type kqRWallFunction; value uniform 10.9; }
+    shroudWall { type kqRWallFunction; value uniform 10.9; }
+    blade      { type kqRWallFunction; value uniform 10.9; }
+}

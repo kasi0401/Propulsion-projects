@@ -1,0 +1,16 @@
+FoamFile { format ascii; class dictionary; location "system"; object fvSolution; }
+solvers
+{
+    e
+    {
+        solver           GAMG;
+        smoother         symGaussSeidel;
+        tolerance        1e-9;
+        relTol           0.01;
+    }
+    eFinal { $e; relTol 0; }
+}
+PIMPLE
+{
+    nNonOrthogonalCorrectors 2;
+}

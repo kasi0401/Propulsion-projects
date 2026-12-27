@@ -1,0 +1,4 @@
+N_cells,Iterations,Exit_Mach,Exact_Exit_Mach,Exit_Mach_Err_pct,Mass_Flow_Err_pct
+80,4600,2.448,2.7575,11.227,1.215
+160,9200,2.5861,2.7575,6.218,0.62
+320,16400,2.6657,2.7575,3.332,0.222

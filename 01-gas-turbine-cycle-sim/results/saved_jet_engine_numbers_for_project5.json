@@ -1,0 +1,56 @@
+{
+  "source_project": "01-gas-turbine-cycle-sim",
+  "description": "Cruise design point for downstream Project 5 turbomachinery aero-structural study",
+  "flight_condition": {
+    "mach": 0.85,
+    "altitude_m": 11000.0
+  },
+  "cycle_design": {
+    "bypass_ratio": 8.0,
+    "opr": 35.0,
+    "optimal_fpr": 1.891,
+    "hpc_pressure_ratio": 18.513,
+    "tit_k": 1600.0,
+    "specific_thrust_n_s_kg": 164.62,
+    "tsfc_g_kn_s": 17.907,
+    "velocity_ratio_v19_v9": 0.632
+  },
+  "stations_t0_k_p0_pa": {
+    "0": {
+      "T0_K": 247.96,
+      "P0_Pa": 36297.7
+    },
+    "2": {
+      "T0_K": 247.96,
+      "P0_Pa": 35571.7
+    },
+    "13": {
+      "T0_K": 303.56,
+      "P0_Pa": 67250.7
+    },
+    "3": {
+      "T0_K": 752.74,
+      "P0_Pa": 1245010.8
+    },
+    "4": {
+      "T0_K": 1600.0,
+      "P0_Pa": 1182760.2
+    },
+    "45": {
+      "T0_K": 1213.26,
+      "P0_Pa": 335325.0
+    },
+    "5": {
+      "T0_K": 782.4,
+      "P0_Pa": 45665.4
+    },
+    "9": {
+      "T0_K": 782.4,
+      "P0_Pa": 44980.4
+    },
+    "19": {
+      "T0_K": 303.56,
+      "P0_Pa": 66242.0
+    }
+  }
+}
